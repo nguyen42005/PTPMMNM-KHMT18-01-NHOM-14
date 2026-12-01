@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Thông báo lịch tổng kết và hạn nộp đồ án FIT4111",
+    "source_info": "Thông báo nội bộ môn học FIT4111 - Học kỳ 1",
+    "usage_rights": "Tài liệu mẫu giảng dạy - được phép dùng thử",
+    "content": "Bộ môn Khoa học máy tính thông báo kế hoạch nghiệm thu đồ án cuối kỳ cho các nhóm sinh viên. Trong tuần này, các nhóm cần rà soát lại toàn bộ mã nguồn trên GitHub và kiểm tra hướng dẫn cài đặt trong tệp README. Nhóm kỹ thuật cần hoàn thành kiểm thử tích hợp giữa ứng dụng PHP và dịch vụ Python trước ngày thứ Năm. Các nhóm cũng phải chuẩn bị sẵn một bộ dữ liệu mẫu để chạy thử trực tiếp trên lớp. Đặc biệt lưu ý, hạn nộp báo cáo cuối kỳ, bản phát hành release và mã nguồn là 17h00 thứ Sáu.",
+    "agreed_by": "Nguyễn Văn A & Trần Thị B",
+    "reference_points": [
+      {
+        "segment_index": 1,
+        "content": "Các nhóm cần rà soát mã nguồn trên GitHub và hướng dẫn cài đặt trong README."
+      },
+      {
+        "segment_index": 2,
+        "content": "Hoàn thành kiểm thử tích hợp giữa PHP và Python trước thứ Năm."
+      },
+      {
+        "segment_index": 4,
+        "content": "Hạn nộp báo cáo cuối kỳ, bản release và mã nguồn là 17h00 thứ Sáu."
+      }
+    ]
+  },
+  {
+    "title": "Quy trình xử lý sự cố dịch vụ tóm tắt văn bản",
+    "source_info": "Tài liệu kỹ thuật nội bộ v1.2",
+    "usage_rights": "Nội bộ / Dùng thử",
+    "content": "Hệ thống tóm tắt tài liệu gồm hai thành phần chính là giao diện web PHP và dịch vụ xử lý Python. Khi người dùng gửi yêu cầu tóm tắt, PHP sẽ tạo một mã yêu cầu duy nhất để theo dõi trạng thái. Nếu dịch vụ Python phản hồi chậm quá 15 giây, PHP sẽ ghi nhận trạng thái lỗi và hiển thị nút thử lại cho người dùng. Thao tác thử lại phải sử dụng lại mã yêu cầu cũ để tránh tạo bản ghi trùng lặp trong cơ sở dữ liệu. Sau khi có kết quả tự động, người biên tập cần kiểm tra lại liên kết đoạn nguồn trước khi bấm duyệt.",
+    "agreed_by": "Nguyễn Văn A & Trần Thị B",
+    "reference_points": [
+      {
+        "segment_index": 1,
+        "content": "PHP tạo mã yêu cầu duy nhất để theo dõi trạng thái tóm tắt."
+      },
+      {
+        "segment_index": 2,
+        "content": "Nếu Python quá thời gian 15 giây, PHP báo lỗi và cho phép thử lại."
+      },
+      {
+        "segment_index": 3,
+        "content": "Thao tác thử lại dùng mã yêu cầu cũ để tránh tạo bản ghi trùng."
+      }
+    ]
+  }
+]

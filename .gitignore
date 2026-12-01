@@ -1,0 +1,22 @@
+# Environment
+.env
+.env.local
+
+# Local reference docs (do not push)
+tailieu.md
+HUONG_DAN_KIEN_TRUC_MA_NGUON_GITHUB_FIT4111.md
+
+# PHP / Composer
+app-php/vendor/
+
+# Python
+service-python/.venv/
+service-python/__pycache__/
+**/__pycache__/
+*.pyc
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

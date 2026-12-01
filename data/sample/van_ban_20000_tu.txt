@@ -1,0 +1,707 @@
+Mục 1. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 2. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 3. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 4. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 5. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 6. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 7. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 8. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 9. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 10. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 11. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 12. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 13. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 14. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 15. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 16. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 17. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 18. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 19. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 20. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 21. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 22. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 23. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 24. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 25. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 26. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 27. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 28. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 29. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 30. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 31. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 32. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 33. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 34. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 35. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 36. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 37. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 38. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 39. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 40. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 41. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 42. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 43. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 44. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 45. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 46. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 47. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 48. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 49. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 50. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 51. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 52. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 53. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 54. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 55. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 56. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 57. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 58. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 59. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 60. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 61. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 62. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 63. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 64. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 65. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 66. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 67. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 68. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 69. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 70. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 71. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 72. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 73. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 74. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 75. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 76. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 77. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 78. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 79. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 80. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 81. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 82. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 83. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 84. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 85. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 86. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 87. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 88. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 89. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 90. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 91. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 92. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 93. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 94. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 95. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 96. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 97. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 98. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 99. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 100. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 101. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 102. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 103. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 104. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 105. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 106. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 107. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 108. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 109. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 110. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 111. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 112. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 113. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 114. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 115. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 116. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 117. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 118. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 119. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 120. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 121. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 122. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 123. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 124. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 125. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 126. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 127. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 128. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 129. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 130. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 131. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 132. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 133. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 134. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 135. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 136. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 137. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 138. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 139. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 140. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 141. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 142. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 143. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 144. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 145. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 146. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 147. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 148. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 149. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 150. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 151. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 152. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 153. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 154. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 155. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 156. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 157. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 158. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 159. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 160. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 161. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 162. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 163. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 164. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 165. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 166. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 167. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 168. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 169. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 170. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 171. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 172. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 173. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 174. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 175. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 176. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 177. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 178. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 179. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 180. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 181. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 182. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 183. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 184. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 185. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 186. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 187. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 188. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 189. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 190. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 191. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 192. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 193. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 194. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 195. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 196. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 197. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 198. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 199. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 200. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 201. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 202. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 203. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 204. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 205. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 206. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 207. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 208. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 209. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 210. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 211. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 212. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 213. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 214. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 215. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 216. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 217. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 218. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 219. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 220. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 221. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 222. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 223. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 224. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 225. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 226. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 227. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 228. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 229. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 230. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 231. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 232. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 233. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 234. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 235. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 236. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 237. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 238. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 239. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 240. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 241. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 242. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 243. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 244. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 245. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 246. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 247. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 248. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 249. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 250. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 251. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 252. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 253. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 254. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 255. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 256. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 257. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 258. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 259. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 260. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 261. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 262. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 263. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 264. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 265. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 266. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 267. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 268. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 269. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 270. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 271. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 272. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 273. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 274. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 275. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 276. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 277. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 278. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 279. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 280. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 281. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 282. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 283. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 284. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 285. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 286. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 287. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 288. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 289. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 290. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 291. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 292. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 293. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 294. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 295. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 296. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 297. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 298. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 299. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 300. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 301. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 302. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 303. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 304. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 305. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 306. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 307. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 308. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 309. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 310. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 311. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 312. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 313. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 314. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 315. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 316. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 317. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 318. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 319. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 320. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 321. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 322. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 323. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 324. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 325. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 326. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 327. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 328. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 329. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 330. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 331. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 332. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 333. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 334. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 335. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 336. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 337. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 338. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 339. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 340. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 341. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 342. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 343. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 344. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 345. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 346. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 347. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 348. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Mục 349. Đối với tài liệu kỹ thuật dài, việc giữ nguyên chỉ số đoạn và làm nổi bật câu gốc giúp người đọc tiết kiệm thời gian đối chiếu. Giao diện cần hỗ trợ cuộn độc lập giữa khung tóm tắt và khung văn bản nguồn trên màn hình máy tính.
+
+Mục 350. Bộ môn Khoa học máy tính triển khai kế hoạch đánh giá chất lượng các công cụ xử lý ngôn ngữ tự nhiên trong học kỳ này. Các nhóm sinh viên cần xây dựng hệ thống tóm tắt văn bản tiếng Việt có khả năng trích xuất ý chính và đối chiếu trực tiếp với đoạn nguồn.
+
+Mục 351. Trong kiến trúc phân tách hai tầng, ứng dụng web PHP chịu trách nhiệm quản lý tài liệu, lưu trữ dữ liệu qua PDO và hiển thị giao diện biên tập. Dịch vụ Python sử dụng FastAPI để tiếp nhận văn bản, tách câu theo đúng vị trí ký tự và chạy thuật toán TextRank.
+
+Mục 352. Khi người dùng hiệu đính bản tóm tắt tự động, hệ thống phải giữ nguyên liên kết tới đoạn nguồn ban đầu hoặc cho phép gắn lại sang đoạn chính xác hơn. Bản đã duyệt sẽ được cấp một mã chia sẻ độc lập để người nhận có thể kiểm chứng từng ý.
+
+Mục 353. Về mặt an toàn dữ liệu, mọi truy vấn cơ sở dữ liệu đều phải dùng tham số hóa để tránh lỗi bảo mật và đảm bảo tính toàn vẹn khi thử lại yêu cầu quá thời gian. Nhóm phát triển cần ghi nhận đầy đủ các trường hợp bỏ sót thông tin hoặc sai nguồn trên bộ mẫu.
+
+Đặc biệt lưu ý: hạn nộp báo cáo tổng kết, mã nguồn trên GitHub và bản phát hành release cuối kỳ là 17h00 thứ Sáu.
